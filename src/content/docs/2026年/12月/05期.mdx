@@ -1,0 +1,189 @@
+---
+title: "第50期 · 如何解读NSA的公告"
+description: "文章解读NSA建议立即迁移到后量子密码，认为256位椭圆曲线可能已被显著削弱，RSA与P-384只能作为过渡，ML-DSA和ML-KEM应尽快部署；依据是NSA、ONCD、CISA联合声明及AI公司披露的密码发现。"
+lastUpdated: 2026-12-05
+---
+
+<div align="center">
+
+# 科技周刊 第50期 · 2026.12.05
+
+本期精选 17 篇高质量科技内容
+
+</div>
+
+## 技术趋势
+
+### [如何解读NSA的公告](https://words.filippo.io/nsa-advisory/)
+
+<div align="center">
+<img src="https://assets.buttondown.email/images/9de91808-1162-407e-a3c4-4f5c21180e7d.jpeg?w=960&amp;fit=max" width="400" alt="" loading="lazy" />
+</div>
+
+文章解读NSA建议立即迁移到后量子密码，认为256位椭圆曲线可能已被显著削弱，RSA与P-384只能作为过渡，ML-DSA和ML-KEM应尽快部署；依据是NSA、ONCD、CISA联合声明及AI公司披露的密码发现。
+
+---
+
+### [Cloudflare将于2027年全面后量子化](https://blog.cloudflare.com/project-quantum-leap/)
+
+<div align="center">
+<img src="https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png" width="400" alt="" loading="lazy" />
+</div>
+
+Cloudflare博客宣布将在2027年实现全面后量子加密。文章归入密码学、后量子密码与安全标签，表明其将系统性迁移现有加密基础设施，以应对量子计算和先收集后解密风险。
+
+---
+
+### [Chrome如何保障HTTPS连接安全](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+
+<div align="center">
+<img src="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024" width="400" alt="" loading="lazy" />
+</div>
+
+Chrome安全团队宣布自2027年3月15日起停止信任使用ECDSA P-256密钥的CA，受影响站点需更换证书；并建议采用X25519MLKEM768混合密钥协商，未来以后量子认证MTC完成迁移。
+
+---
+
+### [AI重新发现了NSA自2015年就已知的密码攻击吗？](https://an.dywa.ng/ecc.html)
+
+文章推测NSA所称近期发现可能是AI重新发现NSA自2015年已知的ECC弱点，而非全新攻击；理由是NSA仍允许P-384与RSA过渡、Chrome仅弃用P-256，且256位曲线长期是默认配置。
+
+---
+
+## 人工智能
+
+### [Amazon Ergo：快速、经济的开放权重模型](https://www.aboutamazon.com/amazon-ergo)
+
+<div align="center">
+<img src="https://assets.aboutamazon.com/dims4/default/d7e762c/2147483647/strip/true/crop/1920x960+0+60/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg" width="400" alt="" loading="lazy" />
+</div>
+
+Amazon发布开放权重模型Ergo，面向软件工程与智能体工作流，主打快速低成本；文章称其在DeepSWE等基准表现强，在美国开放权重模型的七项编码基准中排名第一，并在内部留出任务上优于所测开放模型。
+
+---
+
+### [MiniMax-M4：开放权重、原生多模态的混合专家模型](https://github.com/MiniMax-AI/MiniMax-M4)
+
+<div align="center">
+<img src="https://opengraph.githubassets.com/2ca45816f352741d135c5b2c420f2b281a02c494e4d5f4dd84be0467b92f5beb/MiniMax-AI/MiniMax-M4" width="400" alt="" loading="lazy" />
+</div>
+
+MiniMax发布开放权重原生多模态MoE模型M4，总参数2.74T、每token激活66B、上下文1M；通过软硬件协同、MSA2与MFlashKV把KV缓存卸载到SSD，并采用先扩展后收缩策略做强化学习，权重即将发布。
+
+---
+
+### [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+
+<div align="center">
+<img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png" width="400" alt="" loading="lazy" />
+</div>
+
+Hugging Face页面显示Qwen4-35B-A3B为Apache-2.0的图文到文本MoE模型，提供Transformers、vLLM、SGLang部署方式与评测结果；模型卡表明Qwen4系列继续走开源多模态与MoE路线。
+
+---
+
+### [Prelude 9B：欧洲开放模型](https://openeurollm.eu/blog/prelude-announcement)
+
+<div align="center">
+<img src="https://openeurollm.eu/opengraph-image.jpg" width="400" alt="" loading="lazy" />
+</div>
+
+OpenEuroLLM发布首个开放模型Prelude 9B，基于Qwen3架构，在Leonardo超算用1024块GPU训练约10万亿token，覆盖35种语言；以Apache 2.0开放模型、数据、代码和日志，但为未指令微调的基座模型。
+
+---
+
+### [开放权重模型到底落后多少？](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+
+<div align="center">
+<img src="https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp" width="400" alt="" loading="lazy" />
+</div>
+
+Raschka用Artificial Analysis Progress Index量化开放权重模型落后专有前沿的时间：Kimi K3.1 Pro发布时落后64天，Amazon Ergo落后175天；截至2026年12月3日，二者分别落后约93天和177天。
+
+---
+
+### [未修改的748B DeepSeek-v4.1-Flash在单张RTX 4090上运行](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+
+<div align="center">
+<img src="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3" width="400" alt="" loading="lazy" />
+</div>
+
+Axel Labs演示在单张24GB RTX 4090、EPYC CPU和468GiB主机内存上，以原始FP8+MXFP4精度运行748B DeepSeek-V4.1-Flash；生成6862个token用时91.61秒，解码78.76 token/s，首token延迟4.50秒。
+
+---
+
+## 技术架构
+
+### [Tailscale v1.106中的后量子密钥交换](https://tailscale.com/blog/pqc-key-exchange)
+
+<div align="center">
+<img src="https://tailscale.com/api/og-image?id=4f245bf4-557c-4ebe-8571-b3d8be246abe" width="400" alt="" loading="lazy" />
+</div>
+
+Tailscale v1.106引入混合握手，在WireGuard基础上增加临时ML-KEM-768密钥协商，保护流量免受先收集后解密攻击；该变更经密码学家审查，双方升级后自动启用。
+
+---
+
+### [后量子WireGuard、WireGuard v2、持续的AI发现及其他](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+
+WireGuard作者回应AI密码学进展，建议使用256位预共享密钥，或通过既有隧道运行后量子密钥交换；并已着手WireGuard v2，以版本化密码应对原语更替，同时承认用当前PQC原语保持协议优雅性有挑战。
+
+---
+
+### [智能体执行框架需要自己的eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
+
+UT Austin文章提出ext，受eBPF启发为智能体执行框架提供安全可扩展策略：智能体通过受限类型钩子编写策略，加载前用Z3验证其满足规则；在550多次运行中实现零规则违规，并提升执行性能。
+
+---
+
+## 其他
+
+### [我如何差点找到eMudhra的d=4私钥](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
+
+<div align="center">
+<img src="https://blog.hboeck.de/uploads/dice-numbers.serendipityThumb.jpg" width="400" alt="" loading="lazy" />
+</div>
+
+文章讲述badkeys作者几乎发现eMudhra CA的脆弱ECDSA私钥：受影响密钥的私钥d极小，其中一个为4；作者曾计划检测小私钥但未加入黑名单，否则定时任务本可发现该问题。
+
+---
+
+## 编程开发
+
+### [Rex现已向所有人开放](https://www.superlogical.com/updates/rex-available-to-everyone)
+
+<div align="center">
+<img src="https://www.superlogical.com/updates/rex-available-to-everyone/og.webp" width="400" alt="" loading="lazy" />
+</div>
+
+Superlogical宣布Rex终端向所有人开放，无需邀请；它结合终端前端与多路复用后端，提供macOS、iOS客户端及Linux、Windows、FreeBSD服务端，支持SSH或Tailscale连接、会话持久化和CLI供智能体驱动。
+
+---
+
+## 开源社区
+
+### [misa77：解压速度最高达zstd三倍，压缩率更好](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
+
+<div align="center">
+<img src="https://opengraph.githubassets.com/cae158af530ceea1e1a38064194bfd4d00435185d1883f96bfb7a6c3c33128ef/welcome-to-the-sunny-side/misa77" width="400" alt="" loading="lazy" />
+</div>
+
+misa77是面向一次写入、多次读取场景的LZ压缩库，优先提升解码吞吐；README称在LZ4与zstd类压缩比下解码约快2倍，压缩时内存恒定，并已开源。
+
+---
+
+### [NixOS 26.11发布](https://nixos.org/blog/announcements/2026/nixos-2611/)
+
+<div align="center">
+<img src="https://nixos.org/blog/announcements/2026/nixos-2611/index.webp" width="400" alt="" loading="lazy" />
+</div>
+
+NixOS 26.11“Zokor”发布，包含GNOME 51、GCC 16等更新；Nixpkgs新增8486个包、更新23965个包、移除3098个包，NixOS新增135个模块和2276个配置项，将获7个月安全更新至2027年6月30日。
+
+---
+
+<div align="center">
+
+如果觉得这些内容对你有帮助，欢迎[点个 Star ⭐](https://github.com/binarycoder777/personal-weekly) 或分享给朋友。
+
+</div>
